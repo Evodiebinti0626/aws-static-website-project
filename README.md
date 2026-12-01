@@ -59,5 +59,4 @@ This project demonstrates the deployment of a static portfolio website using Ama
 ## Outcome
 Successfully deployed a publicly accessible static website using AWS cloud services.
 
-## Outcome
-Successfully deployed a publicly accessible static website using AWS cloud services.
+
