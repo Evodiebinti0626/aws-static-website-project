@@ -52,6 +52,7 @@ This project demonstrates the deployment of a static portfolio website using Ama
 6. Verified website availability through the CloudFront URL.
 
 ## Screenshots
+
 ### Live Website
 ![Live Website](website-live.png)
 
