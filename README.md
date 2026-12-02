@@ -66,7 +66,6 @@ This project demonstrates the deployment of a static portfolio website using Ama
 ![Live Website](Screenshot%2026-11-09%20160313.png)
 
 ![Live Website](Screenshot%2026-11-09%20155259.png)
-
 ## Outcome
 Successfully deployed a publicly accessible static website using AWS cloud services.
 
